@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "buzz-relay",
+  "version": "0.1.0",
+  "description": "Work with a Buzz relay (block/buzz) from your agent: list channels and DMs, read and search messages and threads, look up profiles, post messages and replies, and react.",
+  "author": { "name": "Will Bohn" },
+  "homepage": "https://github.com/block/buzz",
+  "license": "MIT",
+  "keywords": ["buzz", "nostr", "relay", "chat", "channels", "mcp"],
+  "extensions": {
+    "com.willbohn.buzz-relay": {
+      "configuration": "Set BUZZ_RELAY_URL (e.g. https://your-community.example) and BUZZ_PRIVATE_KEY (hex or nsec) in the environment that launches the MCP server. Optional: BUZZ_AUTH_TAG (NIP-OA owner attestation JSON, for agent keys), BUZZ_TIMEOUT_SECS. mcp.json passes the BUZZ_* placeholders through; if the client leaves them unexpanded or empty, the server falls back to its inherited environment and the localhost:3000 default."
+    }
+  }
+}
