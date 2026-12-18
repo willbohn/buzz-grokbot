@@ -1,0 +1,8 @@
+# node_modules/@noble is vendored on purpose so the plugin runs with no install step.
+# Do NOT add a node_modules/ rule here.
+.env
+.env.*
+*.log
+*.jsonl
+test/*.json
+.DS_Store

@@ -1,0 +1,7 @@
+{
+  "name": "buzz-relay-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for a Buzz (block/buzz) relay over its NIP-98 HTTP bridge."
+}
